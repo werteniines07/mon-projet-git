@@ -1,1 +1,2 @@
 Deuxième ligne : ajout des fonctionnalités de base
+Troisième ligne : conclusion du fichier
